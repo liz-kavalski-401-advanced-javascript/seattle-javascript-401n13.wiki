@@ -1,5 +1,5 @@
 ## fs module docs
-* fs stands for 'file system
+* fs stands for 'file system'
 * Asynchronous form always takes a completion callback as its last argument.
 * Synchronous form any exceptions are immediately thrown.
 * Why use asynchronous when it prone for errors?
