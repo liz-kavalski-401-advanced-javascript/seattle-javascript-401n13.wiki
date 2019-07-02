@@ -28,8 +28,28 @@
 * Javascript only run one program at a time like a big loop (Event loop).
 * Their can be gaps in executions during which other code runs which is bug in async.
 ## ydkjs - Async
-*
+* happens between the now and then part of a program.
+* The most common unit of chunk is the function.
+* No specification or set of requirements around how the console*.
+* Sometime the console.log has issues giving an output. The main reason this may happen is because I/O is a very slow and blocking part of many programs (not just JS).
+* parallel is about things being able to occur simultaneously.
+* "run-to-completion" behavior is running one program at a time.
+* Concurrency is when two or more "processes"(tasks) are executing simultaneously over the same period, regardless of whether their individual constituent operations happen in parallel (at the same instant on separate processors or cores) or not.
+* Sometime they interact with each other(which sometime can lead to some issuses) and sometime they don't.
+* Cooperative concurrency :the focus isn't so much on interacting via value sharing in scopes.
+* Job queue: a queue hanging off the end of every tick in the event loop queue.(what is a queue?) 
 ## ydkjs - Callbacks
+* Plays an important part in Asyn programing.
+* Can make the code harder to understand.
+* Need to plan carefully and not allow it to do more then one thing at a time.
 ## ydkjs - Promises
+* help with control 
+* Help plan and maintain JD=S code better.
 ## mdn - async/await
+* Asynchronous function returns an AsyncFunction object.
+* Use promises.
+*for snytax https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function.
 ## understanding jest mocks
+* The goal for mocking is to replace something we don’t control with something we do.
+* Mocking is a technique to isolate test subjects by replacing dependencies with objects that you can control and inspect.
+* different ways to use jest mock https://medium.com/@rickhanlonii/understanding-jest-mocks-f0046c68e53c
