@@ -1,4 +1,4 @@
-##Using Express Routing
+## Using Express Routing
 * Routing refers to how an application’s endpoints (URIs) respond to client requests
 * Define routing using methods of the Express app object that correspond to HTTP methods(like get() and post())
 * Methods specify a callback function (sometimes called “handler functions”) called when the application receives a request to the specified route (endpoint) and HTTP method.
@@ -18,7 +18,7 @@
 * The methods on the response object (res) in the following table can send a response to the client, and terminate the request-response cycle.
 *  app.route() allows a person to create a chainable route handler.
 *  express.Router class to create modular, mountable route handlers. A Router instance is a complete middleware and routing system.
-##Express Routing
+## Express Routing
 * Go through how to set it up
 * Express Routing is mini express application without all the bells and whistles of an express application, just the routing stuff
 * Allowed to make our applications more modular and flexible.
