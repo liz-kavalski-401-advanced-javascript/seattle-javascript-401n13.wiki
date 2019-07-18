@@ -1,6 +1,6 @@
 ## Express Router.param() Middleware
 * `router.param(_name,callback_) syntax. 
-  * _name _is a parameter and technically optional
+  * _name_ is a parameter and technically optional
   * the _callback_ is a callback function that takes req, res, next. It also take the value of _name_  
 * dose not take an array as a parameter.
 * Param callback functions are local to the router on which they are defined. 
