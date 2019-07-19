@@ -11,8 +11,8 @@
 * A stack is a data structure that has node.
 * Each node reference the next but not the previous.
 * Common terms:
-  * Enqueue - added to the queue.
-  * Dequeue - removed from the queue.
+  * Enqueue - added to the end of the queue.
+  * Dequeue - removed from the queue from the front.
   * Front - This is the front/first node of the queue.
   * Rear - This is the rear/last node of the queue.
   * Peek - When you Peek you will view the Top node in the stack.
