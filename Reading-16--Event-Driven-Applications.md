@@ -11,3 +11,7 @@
 *  Access the EventEmitter class through the events module.
 * Can be removed.
 * The Object Oriented approach promotes the idea that all behavior of an individual unit (or object) be handled from code within that unit.
+
+#### To read more about for later.
+[Node.js - Event Emitter](https://www.tutorialspoint.com/nodejs/nodejs_event_emitter.htm)
+[Node.js v12.8.0 Documentation](https://nodejs.org/api/events.html)
